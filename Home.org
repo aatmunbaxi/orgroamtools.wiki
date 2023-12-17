@@ -1,2 +1,13 @@
-#+title: Home
+#+title: Demo
 The =orgroamtools= library provides an API to grab data from your =org-roam= collection.
+
+To get started, make sure you =org-roam= database is up to date by running =(org-roam-db-sync)= inside emacs, then locate your =org-roam.db= file.
+On Linux, it is located under your emacs config folder in =.local/cache=.
+The location of your emacs config folder may vary.
+
+Once you've located your database file, load the =orgroamtools.data= module and initialize your collection.
+#+begin_src python
+from orgroamtools.data import RoamGraph
+
+collection = RoamGraph(PATH_TO_ORG_ROAM_DB)
+#+end_src
