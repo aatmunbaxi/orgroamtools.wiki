@@ -1,1 +1,2 @@
-Welcome to the orgroamtools wiki!
+#+title: Home
+The =orgroamtools= library provides an API to grab data from your =org-roam= collection.
