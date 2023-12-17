@@ -1,7 +1,7 @@
 #+title: Demo
 The =orgroamtools= library provides an API to grab data from your =org-roam= collection.
 
-To get started, make sure you =org-roam= database is up to date by running =(org-roam-db-sync)= inside emacs, then locate your =org-roam.db= file.
+To get started, make sure your =org-roam= database is up to date by running =(org-roam-db-sync)= inside emacs, then locate your =org-roam.db= file.
 On Linux, it is located under your emacs config folder in =.local/cache=.
 The location of your emacs config folder may vary.
 
